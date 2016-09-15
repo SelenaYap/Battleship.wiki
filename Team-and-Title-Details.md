@@ -7,4 +7,4 @@ Team members and title of the game:
 3. Selena Yap
 4. Sana Faiz
 
-Title of game: # Battleship
+Title of game: **Battleship**
