@@ -2,6 +2,7 @@
 1. Given an instruction for user to read 
 2. Start new game by clicking "Start"
 
+[[images/Homepage.png]]
 [[images/Instruction.png]]
 
 ## In-Game
