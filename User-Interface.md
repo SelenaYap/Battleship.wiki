@@ -2,6 +2,8 @@
 1. Given an instruction for user to read 
 2. Start new game by clicking "Start"
 
+[[images/Instruction.png]]
+
 ## In-Game
 1. User needs to place user's ships on the grid
 2. Press OK to begin the game
