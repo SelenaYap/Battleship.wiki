@@ -13,5 +13,7 @@
 
 [[images/inGame.png]]
 
+[[images/inGame2.png]]
+
 ## Result
 1. User is able to see the result of the game after the ships of user or enemy has been fired 
