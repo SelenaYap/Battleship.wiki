@@ -24,7 +24,18 @@ Summary of type of ships:
 ![mineswpr](http://www.allwoodships.com/MilitaryShips/MineWarfare/Image/MSO-448-Illusive,page.jpg)
 
 (2) Game Board
+
 ![board](http://i.imgur.com/GRRMF.png)
 
-![x](https://studentsswinburneedu-my.sharepoint.com/personal/100066109_students_swinburne_edu_my/_layouts/15/guestaccess.aspx?guestaccesstoken=lnpr5zLeCBdSIDugtcEfPZ4GNbhlZlxNXXsuuGV0AFE%3d&docid=2_0dd1c976677d14df5b8aa70923cdf4233&rev=1)
+(3) Welcoming Screen
+
+![welcome](http://gameflashsite.wordpress.com/files/2009/12/e0b980e0b881e0b8a1e0b980e0b8a3e0b8b7e0b8ade0b8a3e0b89a.gif)
+
+(4) Ship Deployment
+
+![deploy](http://file1.npage.de/003431/08/bilder/schiffe_versenken.jpg)
+
+
+
+
 **(B) Sounds**
