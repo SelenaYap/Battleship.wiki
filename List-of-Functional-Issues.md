@@ -2,7 +2,7 @@
 
 * Using the left mouse-click, the user can move his/her selected ship but it works at first click then stops in between. The user needs to click a couples of times again to place any of the selected ships on the grid.
 
-* The right and up arrows in the Battleship game for moving the selected ship don't function properly either. If suppose the user wants to move the selected ship upwards, it will work once but then the up arrow remains selected (yellow outline around it) but the button stops working completely. If the user clicks on the right arrow, the up arrow still remains selected with the yellow outline.
+* The right and up arrows in the Battleship game for moving the selected ship don't function properly either. If suppose the user wants to move the selected ship upwards, it will work once but then the button stops working completely. If the user clicks on the right arrow, same issue occurs.
 
 ## Grid Issue
 
