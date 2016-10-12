@@ -16,7 +16,7 @@
 -The code in this GameLogic's file has been documented everything. There is no any differrent found after converting the code into c# code 
 
 ### 6. GameResources
-- There is about 50% of the functions inside this GameResources' file has been documented. Some of the code or functions that are not docummented yet needs to be fix in converted code
+-There is about 50% of the functions inside this GameResources' file has been documented. Some of the code or functions that are not docummented yet needs to be fix in converted code
 
 ### 7. GameState 
 -The whole document in this code's file has been fully documented with summaries for each of the functions. There is no changes found before and after converting into C# code
