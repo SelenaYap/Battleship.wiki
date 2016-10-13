@@ -1,6 +1,6 @@
 ## Selection/Placement of Ships
 
-• Position of ship moves after every mouse click but changes unsystematic ally to random positions.
+• Position of ship moves after every mouse click but changes unsystematically to random positions.
 • Right and Up buttons completely malfunction.
 • Clicking on certain ships at random instances would make the ships disappear.
 
@@ -10,8 +10,8 @@
 
 ## Game-play
 
-• Issue between the turns for players and AI has been **fixed**.
+• Issue between the turns for players and AI seemed to be fixed at first but after playing the game for a while the same issue occurred. AI got more turns than the player.
 
 ## Scoreboard
 
-• Issue for scoreboard remains unresolved.
+• Issue for scoreboard remains unresolved. Name of the player does not show up in the list.
