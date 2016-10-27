@@ -5,9 +5,9 @@
 
 ### 2) Message and icon displays whose turn it is (computer or me).
 - Iylia, Sana
-3) Display pop-up or splash screen on a hit (animation related) and display helpful tips checkbox display (optional).
+### 3) Display pop-up or splash screen on a hit (animation related) and display helpful tips checkbox display (optional).
 - Nurul, Selena
-4) Adjust music volume by dragging on a scale. Add buttons like back button for high score screen and reset button for ships’ selection screen.
+### 4) Adjust music volume by dragging on a scale. Add buttons like back button for high score screen and reset button for ships’ selection screen.
 - Sana, Selena, Iylia
 
 
