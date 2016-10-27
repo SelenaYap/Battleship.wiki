@@ -1,8 +1,9 @@
 ## New Features/Improvements for Battleship:
 
-1) Display player name followed by the record of that particular player (At the beginning of the game). If possible, implement a database.
+### 1) Display player name followed by the record of that particular player (At the beginning of the game). If possible, implement a database.
 - Nurul, Sana
-2) Message and icon displays whose turn it is (computer or me).
+
+### 2) Message and icon displays whose turn it is (computer or me).
 - Iylia, Sana
 3) Display pop-up or splash screen on a hit (animation related) and display helpful tips checkbox display (optional).
 - Nurul, Selena
