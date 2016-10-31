@@ -1,5 +1,6 @@
-## New Features/Improvements for Battleship:
+# New Features/Improvements for Battleship:
 
+## Sprint 1: 
 ### 1) Display player name followed by the record of that particular player (At the beginning of the game). If possible, implement a database.
 - Nurul, Sana
 
@@ -11,6 +12,24 @@
 
 ### 4) Adjust music volume by dragging on a scale. Add buttons like back button for high score screen and reset button for ships’ selection screen.
 - Sana, Selena, Iylia
+
+## Sprint 2:
+### 1) Animation Sprite
+The beam is an image for an animated sprite. This can be used to provide an animated background for the menu screens. See if you can implement the code for this.
+- Nurul
+
+### 2) Adjust music volume
+Volume modifications made by dragging on a scale.
+- Iylia
+
+### 3) Cheat Button
+Allows user to view AI's grid when C and shift key are held down.
+- Selena
+
+### 4) Back button & Reset button
+Back button for high score screen and reset button for ships’ selection screen
+- Sana
+
 
 
 ## Bugs
