@@ -1,7 +1,6 @@
 ## **New Features/Improvements for Battleship:**
 
 ### **Sprint 1:**
-
 #### 1) Display player name followed by the record of that particular player (At the beginning of the game). If possible, implement a database.
 #### _- Nurul_
 
@@ -24,7 +23,6 @@
 #### _- Sana_
 
 ### **Sprint 2:**
-
 #### 1) Add a beam image as an animated sprite background for the menu screen.
 #### _- Nurul_
 
@@ -38,8 +36,8 @@
 #### _- Sana_
 
 
-### **Bugs (Spotted before starting Sprint Activity):**
 
+### **Bugs (Spotted before starting Sprint Activity):**
 #### 1) Unable to locate audio files sound.wav and siren.wav. 
 #### 2) Number of shots increment automatically when the player clicks on the same spot or position and also on the previous attacked ship.
 #### 3) Player is unable to write down their name for high score board after winning the game.
